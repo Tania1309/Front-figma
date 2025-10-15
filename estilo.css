@@ -244,6 +244,11 @@ section h2 {
     color: #555;
     font-size: 0.95rem;
 }
+#formulario{
+    display: flex;
+justify-content: center;
+padding: 8px;
+}
 
 footer {
     background-color: #1a1a1a;
